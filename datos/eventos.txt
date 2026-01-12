@@ -1,0 +1,11 @@
+# Calendario academico
+21 09 2025 Inicio del curso academico
+
+# Evaluaciones
+30 09 2025 Primer control parcial
+05 11 2025 Entrega practica de arboles binarios
+01 12 2025 Presentacion del proyecto final
+15 01 2026 Examen final del primer cuatrimestre
+12 09 2025 Examen de Estructura de Datos
+05 11 2025 Entrega practica de contenedor STL
+05 11 2025 Fichita de repaso

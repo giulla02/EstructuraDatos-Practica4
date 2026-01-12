@@ -1,0 +1,41 @@
+#-----------------------------------------------------------
+# Configuración básica del proyecto
+#-----------------------------------------------------------
+
+PROJECT_NAME           = "Practica 4 - Arbol de Eventos (ABB)"
+PROJECT_BRIEF          = "Gestion de eventos mediante un arbol binario de busqueda con FIFO por fecha"
+OUTPUT_DIRECTORY       = doc/output
+
+#-----------------------------------------------------------
+# Entrada
+#-----------------------------------------------------------
+
+INPUT                  = include src
+RECURSIVE              = YES
+FILE_PATTERNS          = *.h *.cpp
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+
+#-----------------------------------------------------------
+# Salida
+#-----------------------------------------------------------
+
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+QUIET                  = YES
+WARNINGS               = YES
+
+#-----------------------------------------------------------
+# Estilo
+#-----------------------------------------------------------
+
+JAVADOC_AUTOBRIEF      = YES
+MULTILINE_CPP_IS_BRIEF = YES
+OPTIMIZE_OUTPUT_FOR_C  = YES
+
+#-----------------------------------------------------------
+# Diagramas
+#-----------------------------------------------------------
+
+HAVE_DOT               = NO
